@@ -39,3 +39,6 @@
 
 /* Venue and travel: aligned two-column information band. */
 .travel-directions,.travel-accommodation{min-width:0}.travel-directions .grid{grid-template-columns:1fr;gap:1.35rem}.travel-directions .card p{margin-bottom:0}.travel-directions .section-head{margin-bottom:1.5rem}.travel-accommodation h2{font-size:clamp(1.65rem,3vw,2.6rem)}.travel-accommodation .accommodation-dates{gap:1.25rem}.travel-accommodation .g-v{font-size:clamp(1rem,1.5vw,1.15rem)}
+
+/* Simplify the travel and accommodation information. */
+.travel-directions .card{border-top:0;padding-top:0}.travel-accommodation .accommodation-note{margin-top:1.25rem}
