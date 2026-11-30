@@ -32,7 +32,6 @@
   <div class="container page-banner-inner">
     <div class="breadcrumb"><a href="index.html">Home</a> · Programme</div>
     <h1>Programme</h1>
-    <p>A three-day schedule of morning and afternoon talk sessions. All times are Indian Standard Time (IST, UTC+5:30).</p>
   </div>
 </section>
 
@@ -48,14 +47,17 @@
     </div>
 
     <!-- Tabs -->
-    <div class="tabs" role="tablist" aria-label="Programme days">
-      <button class="tab-btn" role="tab" id="tab-d1" aria-controls="panel-d1" aria-selected="true" tabindex="0">Day 1 · Sat 12 Dec</button>
-      <button class="tab-btn" role="tab" id="tab-d2" aria-controls="panel-d2" aria-selected="false" tabindex="-1">Day 2 · Sun 13 Dec</button>
-      <button class="tab-btn" role="tab" id="tab-d3" aria-controls="panel-d3" aria-selected="false" tabindex="-1">Day 3 · Mon 14 Dec</button>
+    <input type="radio" class="day-choice visually-hidden" name="programme-day" id="day-choice-1" checked>
+    <input type="radio" class="day-choice visually-hidden" name="programme-day" id="day-choice-2">
+    <input type="radio" class="day-choice visually-hidden" name="programme-day" id="day-choice-3">
+    <div class="tabs day-tabs" aria-label="Programme days">
+      <label class="day-label" for="day-choice-1">Day 1 · Sat 12 Dec</label>
+      <label class="day-label" for="day-choice-2">Day 2 · Sun 13 Dec</label>
+      <label class="day-label" for="day-choice-3">Day 3 · Mon 14 Dec</label>
     </div>
 
     <!-- DAY 1 -->
-    <div class="tab-panel active" id="panel-d1" role="tabpanel" aria-labelledby="tab-d1">
+    <div class="day-panel" id="panel-d1" aria-label="Day 1 schedule">
       <h2>Day 1 — Saturday, 12 December 2026</h2>
       <table class="sched">
         <thead><tr><th>Time (IST)</th><th>Session</th><th>Description</th></tr></thead>
@@ -78,7 +80,7 @@
     </div>
 
     <!-- DAY 2 -->
-    <div class="tab-panel" id="panel-d2" role="tabpanel" aria-labelledby="tab-d2">
+    <div class="day-panel" id="panel-d2" aria-label="Day 2 schedule">
       <h2>Day 2 — Sunday, 13 December 2026</h2>
       <table class="sched">
         <thead><tr><th>Time (IST)</th><th>Session</th><th>Description</th></tr></thead>
@@ -101,7 +103,7 @@
     </div>
 
     <!-- DAY 3 -->
-    <div class="tab-panel" id="panel-d3" role="tabpanel" aria-labelledby="tab-d3">
+    <div class="day-panel" id="panel-d3" aria-label="Day 3 schedule">
       <h2>Day 3 — Monday, 14 December 2026</h2>
       <table class="sched">
         <thead><tr><th>Time (IST)</th><th>Session</th><th>Description</th></tr></thead>
