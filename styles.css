@@ -42,3 +42,13 @@
 
 /* Simplify the travel and accommodation information. */
 .travel-directions .card{border-top:0;padding-top:0}.travel-accommodation .accommodation-note{margin-top:1.25rem}
+
+/* Final typographic and navigation refinements */
+.hero-kicker{font-size:clamp(.92rem,1.55vw,1.25rem);letter-spacing:.105em;line-height:1.5;color:var(--wine);margin-bottom:1.3rem}
+.page-banner{padding:clamp(30px,4.5vw,56px) 0}.page-banner .breadcrumb{margin-bottom:.8rem}
+.about-objectives h2,.about-themes h2{font-size:clamp(1.65rem,2.7vw,2.3rem);margin-bottom:1.2rem}.about-objectives .lead{font-size:1rem}
+.site-header{position:sticky;top:0;z-index:10}.site-header .nav{min-height:82px}html{scroll-padding-top:110px}.site-footer{padding:2.3rem 0}.site-footer p:last-child{margin-bottom:0}
+.convenor-grid{margin:2rem 0;gap:clamp(1.5rem,5vw,4rem)}.convenor{border-top:1px solid var(--line);padding-top:1.15rem}.convenor h3{font-size:1.45rem;margin-bottom:.4rem}.contact-notes{max-width:78ch}.contact-notes p:last-child{margin-bottom:0}.contact-overview h2{margin-bottom:.5rem}
+.faq-item summary{list-style:none;cursor:pointer}.faq-item summary::-webkit-details-marker{display:none}.faq-item[open] .chev{transform:rotate(180deg)}.js .faq-item[open] .faq-a{display:block}.faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media(max-width:1060px){.site-header .nav{min-height:72px}.nav-links.open{max-height:calc(100dvh - 100px);overflow:auto}}
+@media(max-width:680px){.hero-kicker{font-size:.95rem;letter-spacing:.08em}.page-banner{padding:32px 0}.site-header .nav{min-height:68px}html{scroll-padding-top:100px}}
