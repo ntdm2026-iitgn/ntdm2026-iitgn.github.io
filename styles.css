@@ -53,9 +53,9 @@
 @media(max-width:1060px){.site-header .nav{min-height:72px}.nav-links.open{max-height:calc(100dvh - 100px);overflow:auto}}
 @media(max-width:680px){.hero-kicker{font-size:.95rem;letter-spacing:.08em}.page-banner{padding:32px 0}.site-header .nav{min-height:68px}html{scroll-padding-top:100px}}
 
-/* Venue and directions side by side, balanced 25-speaker roster. */
+/* Venue and directions side by side, balanced 24-speaker roster. */
 .travel-venue{min-width:0}.travel-venue .map-wrap{margin-top:1.5rem}.travel-venue .map-wrap iframe{height:300px}.travel-directions h2,.travel-venue h2{font-size:clamp(1.65rem,3vw,2.6rem)}.travel-overview .travel-directions{min-width:0}
-@media(min-width:681px){.speaker-list{grid-template-rows:repeat(13,auto)}}
+@media(min-width:681px){.speaker-list{grid-template-rows:repeat(12,auto)}}
 
 /* NTDM 2026 poster-inspired palette: forest green, terracotta red and warm ivory. */
 .hero h1 em{display:block;color:var(--rust);font-weight:400;font-style:italic}
